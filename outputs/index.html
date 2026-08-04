@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OncoVariant results</title>
+  <style>
+    :root { --ink:#102a43; --blue:#245b78; --pale:#eef6fa; --line:#d8e2e8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Inter,Arial,sans-serif; color:#1f2933; background:#f6f8fa; }
+    main { max-width:1120px; margin:auto; padding:48px 24px 72px; }
+    h1 { color:var(--ink); margin:0 0 8px; font-size:42px; }
+    .subtitle { color:#52606d; margin:0 0 30px; }
+    .cards { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+    .card, section { background:white; border:1px solid var(--line); border-radius:14px; box-shadow:0 8px 24px #102a430d; }
+    .card { padding:22px; }
+    .value { color:var(--blue); font-size:32px; font-weight:800; }
+    .label { color:#52606d; font-size:14px; margin-top:4px; }
+    section { margin-top:22px; padding:24px; }
+    .grid { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+    h2 { color:var(--ink); margin:0 0 16px; }
+    table { width:100%; border-collapse:collapse; }
+    th,td { padding:10px 12px; border-bottom:1px solid var(--line); text-align:left; }
+    th { color:var(--ink); background:var(--pale); }
+    img { width:100%; height:auto; }
+    .note { color:#52606d; font-size:14px; line-height:1.55; }
+    @media (max-width:800px) { .cards,.grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body><main>
+  <h1>OncoVariant</h1>
+  <p class="subtitle">Public TCGA somatic-variant analysis · brca_tcga_pan_can_atlas_2018 · TP53, PIK3CA, BRCA1, BRCA2, ESR1, ERBB2, PTEN, AKT1</p>
+  <div class="cards">
+    <div class="card"><div class="value">1,084</div><div class="label">study samples</div></div>
+    <div class="card"><div class="value">932</div><div class="label">normalized variants</div></div>
+    <div class="card"><div class="value">63.1%</div><div class="label">samples altered in selected panel</div></div>
+    <div class="card"><div class="value">199</div><div class="label">high-impact consequences</div></div>
+  </div>
+  <section class="grid"><div><h2>Variants by gene</h2><img src="mutation_counts_by_gene.svg" alt="Mutation records by gene"></div>
+  <div><h2>Consequence distribution</h2><img src="mutation_consequences.svg" alt="Mutation consequence distribution"></div></section>
+  <section class="grid"><div><h2>Gene counts</h2><table><thead><tr><th>Gene</th><th>Records</th></tr></thead><tbody><tr><td>PIK3CA</td><td>387</td></tr><tr><td>TP53</td><td>353</td></tr><tr><td>PTEN</td><td>64</td></tr><tr><td>ERBB2</td><td>33</td></tr><tr><td>BRCA2</td><td>32</td></tr><tr><td>AKT1</td><td>27</td></tr><tr><td>BRCA1</td><td>27</td></tr><tr><td>ESR1</td><td>9</td></tr></tbody></table></div>
+  <div><h2>Recurrent protein changes</h2><table><thead><tr><th>Gene</th><th>Change</th><th>Records</th></tr></thead><tbody><tr><td>PIK3CA</td><td>H1047R</td><td>129</td></tr><tr><td>PIK3CA</td><td>E545K</td><td>65</td></tr><tr><td>PIK3CA</td><td>E542K</td><td>43</td></tr><tr><td>AKT1</td><td>E17K</td><td>25</td></tr><tr><td>TP53</td><td>R175H</td><td>21</td></tr><tr><td>PIK3CA</td><td>N345K</td><td>18</td></tr><tr><td>PIK3CA</td><td>H1047L</td><td>13</td></tr><tr><td>TP53</td><td>R273H</td><td>13</td></tr><tr><td>PIK3CA</td><td>E726K</td><td>10</td></tr><tr><td>TP53</td><td>R196*</td><td>8</td></tr></tbody></table></div></section>
+  <section><h2>Pairwise gene associations</h2><table><thead><tr><th>Gene A</th><th>Gene B</th><th>Both</th><th>Odds ratio</th><th>FDR q</th><th>Direction</th></tr></thead><tbody><tr><td>PIK3CA</td><td>TP53</td><td>81</td><td>0.54</td><td>0.000752</td><td>mutual-exclusion</td></tr><tr><td>BRCA1</td><td>ESR1</td><td>3</td><td>23.11</td><td>0.0121</td><td>co-occurrence</td></tr><tr><td>BRCA2</td><td>ESR1</td><td>3</td><td>21.33</td><td>0.0121</td><td>co-occurrence</td></tr><tr><td>AKT1</td><td>PIK3CA</td><td>2</td><td>0.20</td><td>0.0375</td><td>mutual-exclusion</td></tr><tr><td>BRCA2</td><td>ERBB2</td><td>4</td><td>6.86</td><td>0.0392</td><td>co-occurrence</td></tr><tr><td>ESR1</td><td>PTEN</td><td>3</td><td>9.90</td><td>0.0453</td><td>co-occurrence</td></tr><tr><td>BRCA1</td><td>TP53</td><td>15</td><td>2.71</td><td>0.0454</td><td>co-occurrence</td></tr><tr><td>ERBB2</td><td>ESR1</td><td>2</td><td>12.25</td><td>0.0827</td><td>co-occurrence</td></tr><tr><td>ESR1</td><td>PIK3CA</td><td>6</td><td>3.99</td><td>0.107</td><td>co-occurrence</td></tr><tr><td>AKT1</td><td>TP53</td><td>4</td><td>0.40</td><td>0.167</td><td>mutual-exclusion</td></tr></tbody></table></section>
+  <section><h2>Interpretation</h2><p class="note">This is a selected-gene research analysis, not whole-exome mutation burden. Counts may include multiple variants per sample and are not clinical prevalence estimates. Pairwise tests use two-sided Fisher exact tests with Benjamini-Hochberg correction. Results are for research-software demonstration, not medical decision-making.</p></section>
+</main></body></html>

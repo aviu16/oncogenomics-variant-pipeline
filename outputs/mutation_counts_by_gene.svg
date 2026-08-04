@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="468" viewBox="0 0 900 468">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30" y="38" font-family="Arial" font-size="24" font-weight="700" fill="#17324d">Mutation records by gene</text>
+<text x="30" y="92" font-family="Arial" font-size="16" fill="#222">PIK3CA</text>
+<rect x="170" y="70" width="640" height="28" rx="4" fill="#245b78"/>
+<text x="820" y="91" font-family="Arial" font-size="15" fill="#222">387</text>
+<text x="30" y="138" font-family="Arial" font-size="16" fill="#222">TP53</text>
+<rect x="170" y="116" width="583" height="28" rx="4" fill="#245b78"/>
+<text x="763" y="137" font-family="Arial" font-size="15" fill="#222">353</text>
+<text x="30" y="184" font-family="Arial" font-size="16" fill="#222">PTEN</text>
+<rect x="170" y="162" width="105" height="28" rx="4" fill="#245b78"/>
+<text x="285" y="183" font-family="Arial" font-size="15" fill="#222">64</text>
+<text x="30" y="230" font-family="Arial" font-size="16" fill="#222">ERBB2</text>
+<rect x="170" y="208" width="54" height="28" rx="4" fill="#245b78"/>
+<text x="234" y="229" font-family="Arial" font-size="15" fill="#222">33</text>
+<text x="30" y="276" font-family="Arial" font-size="16" fill="#222">BRCA2</text>
+<rect x="170" y="254" width="52" height="28" rx="4" fill="#245b78"/>
+<text x="232" y="275" font-family="Arial" font-size="15" fill="#222">32</text>
+<text x="30" y="322" font-family="Arial" font-size="16" fill="#222">AKT1</text>
+<rect x="170" y="300" width="44" height="28" rx="4" fill="#245b78"/>
+<text x="224" y="321" font-family="Arial" font-size="15" fill="#222">27</text>
+<text x="30" y="368" font-family="Arial" font-size="16" fill="#222">BRCA1</text>
+<rect x="170" y="346" width="44" height="28" rx="4" fill="#245b78"/>
+<text x="224" y="367" font-family="Arial" font-size="15" fill="#222">27</text>
+<text x="30" y="414" font-family="Arial" font-size="16" fill="#222">ESR1</text>
+<rect x="170" y="392" width="14" height="28" rx="4" fill="#245b78"/>
+<text x="194" y="413" font-family="Arial" font-size="15" fill="#222">9</text>
+</svg>

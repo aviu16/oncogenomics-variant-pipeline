@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="468" viewBox="0 0 900 468">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30" y="38" font-family="Arial" font-size="24" font-weight="700" fill="#17324d">Mutation consequence distribution</text>
+<text x="30" y="92" font-family="Arial" font-size="16" fill="#222">Missense_Mutation</text>
+<rect x="170" y="70" width="640" height="28" rx="4" fill="#245b78"/>
+<text x="820" y="91" font-family="Arial" font-size="15" fill="#222">702</text>
+<text x="30" y="138" font-family="Arial" font-size="16" fill="#222">Frame_Shift_Del</text>
+<rect x="170" y="116" width="71" height="28" rx="4" fill="#245b78"/>
+<text x="251" y="137" font-family="Arial" font-size="15" fill="#222">78</text>
+<text x="30" y="184" font-family="Arial" font-size="16" fill="#222">Nonsense_Mutation</text>
+<rect x="170" y="162" width="61" height="28" rx="4" fill="#245b78"/>
+<text x="241" y="183" font-family="Arial" font-size="15" fill="#222">67</text>
+<text x="30" y="230" font-family="Arial" font-size="16" fill="#222">Splice_Site</text>
+<rect x="170" y="208" width="30" height="28" rx="4" fill="#245b78"/>
+<text x="210" y="229" font-family="Arial" font-size="15" fill="#222">33</text>
+<text x="30" y="276" font-family="Arial" font-size="16" fill="#222">In_Frame_Del</text>
+<rect x="170" y="254" width="25" height="28" rx="4" fill="#245b78"/>
+<text x="205" y="275" font-family="Arial" font-size="15" fill="#222">28</text>
+<text x="30" y="322" font-family="Arial" font-size="16" fill="#222">Frame_Shift_Ins</text>
+<rect x="170" y="300" width="19" height="28" rx="4" fill="#245b78"/>
+<text x="199" y="321" font-family="Arial" font-size="15" fill="#222">21</text>
+<text x="30" y="368" font-family="Arial" font-size="16" fill="#222">Splice_Region</text>
+<rect x="170" y="346" width="1" height="28" rx="4" fill="#245b78"/>
+<text x="181" y="367" font-family="Arial" font-size="15" fill="#222">2</text>
+<text x="30" y="414" font-family="Arial" font-size="16" fill="#222">In_Frame_Ins</text>
+<rect x="170" y="392" width="0" height="28" rx="4" fill="#245b78"/>
+<text x="180" y="413" font-family="Arial" font-size="15" fill="#222">1</text>
+</svg>
